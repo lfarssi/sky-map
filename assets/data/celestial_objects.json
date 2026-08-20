@@ -1,0 +1,320 @@
+{
+  "version": "1.0",
+  "objects": [
+    {
+      "id": "sun",
+      "name": "Sun",
+      "type": "star",
+      "rightAscension": 10.0,
+      "declination": 12.5,
+      "magnitude": -26.74,
+      "mass": "1.989 × 10³⁰ kg",
+      "radius": "696,340 km",
+      "distance": "149,600,000 km (1 AU)",
+      "colorHex": "#FFD700",
+      "description": "The Sun is the star at the center of the Solar System. It is a nearly perfect sphere of hot plasma, heated to incandescence by nuclear fusion reactions in its core. The Sun radiates energy mainly as visible light, ultraviolet light, and infrared radiation.",
+      "facts": [
+        "Accounts for 99.86% of the total mass of the Solar System",
+        "Surface temperature is about 5,500°C (9,932°F)",
+        "Light takes approximately 8 minutes and 20 seconds to reach Earth"
+      ]
+    },
+    {
+      "id": "moon",
+      "name": "Moon",
+      "type": "satellite",
+      "rightAscension": 14.2,
+      "declination": -18.4,
+      "magnitude": -12.74,
+      "mass": "7.342 × 10²² kg",
+      "radius": "1,737.4 km",
+      "distance": "384,400 km",
+      "colorHex": "#E6E6FA",
+      "description": "The Moon is Earth's only natural satellite. It is the fifth largest satellite in the Solar System and the largest relative to the size of its primary planet.",
+      "facts": [
+        "The Moon is in synchronous rotation with Earth, showing the same side always",
+        "Gravity on the Moon is about 1/6th of Earth's gravity",
+        "First human landing was Apollo 11 in 1969"
+      ]
+    },
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "type": "planet",
+      "rightAscension": 8.5,
+      "declination": 18.2,
+      "magnitude": -0.4,
+      "mass": "3.3011 × 10²³ kg",
+      "radius": "2,439.7 km",
+      "distance": "77,000,000 km",
+      "colorHex": "#B5A642",
+      "description": "Mercury is the smallest planet in the Solar System and the closest to the Sun. Its orbit around the Sun takes 87.97 Earth days, the shortest of all the Sun's planets.",
+      "facts": [
+        "Has extreme temperature variations from -180°C at night to 430°C during the day",
+        "Has no moons or rings",
+        "Has a heavily cratered surface similar to Earth's Moon"
+      ]
+    },
+    {
+      "id": "venus",
+      "name": "Venus",
+      "type": "planet",
+      "rightAscension": 6.8,
+      "declination": 24.1,
+      "magnitude": -4.4,
+      "mass": "4.8675 × 10²⁴ kg",
+      "radius": "6,051.8 km",
+      "distance": "41,000,000 km",
+      "colorHex": "#FFC649",
+      "description": "Venus is the second planet from the Sun and the brightest natural object in Earth's night sky after the Moon. It is often called Earth's twin because of its similar size and density.",
+      "facts": [
+        "Hottest planet in the Solar System due to runaway greenhouse effect (465°C)",
+        "Rotates backwards (clockwise) relative to most other planets",
+        "A day on Venus (243 Earth days) is longer than its year (225 Earth days)"
+      ]
+    },
+    {
+      "id": "earth",
+      "name": "Earth",
+      "type": "planet",
+      "rightAscension": 0.0,
+      "declination": 0.0,
+      "magnitude": -3.8,
+      "mass": "5.972 × 10²⁴ kg",
+      "radius": "6,371 km",
+      "distance": "0 km (Home)",
+      "colorHex": "#4B9CD3",
+      "description": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
+      "facts": [
+        "71% of Earth's surface is covered by water",
+        "Protected by a magnetic field that shields it from solar radiation",
+        "Atmosphere consists of 78% Nitrogen and 21% Oxygen"
+      ]
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "type": "planet",
+      "rightAscension": 3.4,
+      "declination": 16.8,
+      "magnitude": 0.8,
+      "mass": "6.4171 × 10²³ kg",
+      "radius": "3,389.5 km",
+      "distance": "225,000,000 km",
+      "colorHex": "#E27B58",
+      "description": "Mars is the fourth planet from the Sun and the second-smallest planet in the Solar System. Known as the Red Planet due to iron oxide (rust) on its surface.",
+      "facts": [
+        "Home to Olympus Mons, the largest volcano in the Solar System",
+        "Has two small moons: Phobos and Deimos",
+        "Target of extensive exploration by rovers including Curiosity and Perseverance"
+      ]
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "type": "planet",
+      "rightAscension": 2.1,
+      "declination": 11.4,
+      "magnitude": -2.2,
+      "mass": "1.8982 × 10²⁷ kg",
+      "radius": "69,911 km",
+      "distance": "628,000,000 km",
+      "colorHex": "#C88B3A",
+      "description": "Jupiter is the fifth planet from the Sun and the largest in the Solar System. It is a gas giant with a mass more than two and a half times that of all the other planets combined.",
+      "facts": [
+        "Famous for its Great Red Spot, a storm larger than Earth raging for centuries",
+        "Has 95 confirmed moons, including Ganymede (largest moon in the solar system)",
+        "Has a faint planetary ring system"
+      ]
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "type": "planet",
+      "rightAscension": 22.8,
+      "declination": -11.2,
+      "magnitude": 0.6,
+      "mass": "5.6834 × 10²⁶ kg",
+      "radius": "58,232 km",
+      "distance": "1,200,000,000 km",
+      "colorHex": "#E4D191",
+      "description": "Saturn is the sixth planet from the Sun and the second-largest planet in the Solar System. It is best known for its prominent, complex ring system made of ice and rock.",
+      "facts": [
+        "Density is so low that it would float in water if there were a bathtub big enough",
+        "Has 146 confirmed moons, with Titan being larger than Mercury",
+        "Rings extend up to 282,000 km from the planet"
+      ]
+    },
+    {
+      "id": "uranus",
+      "name": "Uranus",
+      "type": "planet",
+      "rightAscension": 3.1,
+      "declination": 17.5,
+      "magnitude": 5.7,
+      "mass": "8.6810 × 10²⁵ kg",
+      "radius": "25,362 km",
+      "distance": "2,900,000,000 km",
+      "colorHex": "#7BCCB5",
+      "description": "Uranus is the seventh planet from the Sun. It is an ice giant composed primarily of water, ammonia, and methane ice, giving it a pale blue-green hue.",
+      "facts": [
+        "Rotates on its side with an extreme axial tilt of 97.8 degrees",
+        "Has 28 known moons named after characters from Shakespeare and Alexander Pope",
+        "Coldest planetary atmosphere in the Solar System (-224°C)"
+      ]
+    },
+    {
+      "id": "neptune",
+      "name": "Neptune",
+      "type": "planet",
+      "rightAscension": 23.9,
+      "declination": -2.3,
+      "magnitude": 7.8,
+      "mass": "1.0241 × 10²⁶ kg",
+      "radius": "24,622 km",
+      "distance": "4,300,000,000 km",
+      "colorHex": "#4169E1",
+      "description": "Neptune is the eighth and farthest known solar planet from the Sun. It is an ice giant with a deep vivid blue coloration caused by atmospheric methane.",
+      "facts": [
+        "Has the strongest winds recorded in the Solar System, reaching 2,100 km/h",
+        "Takes nearly 165 Earth years to complete one orbit around the Sun",
+        "Triton, its largest moon, orbits in a retrograde direction"
+      ]
+    },
+    {
+      "id": "pluto",
+      "name": "Pluto",
+      "type": "dwarf_planet",
+      "rightAscension": 20.2,
+      "declination": -22.7,
+      "magnitude": 14.4,
+      "mass": "1.303 × 10²² kg",
+      "radius": "1,188.3 km",
+      "distance": "5,900,000,000 km",
+      "colorHex": "#D2B48C",
+      "description": "Pluto is a dwarf planet in the Kuiper belt, a ring of bodies beyond the orbit of Neptune. It was classified as the ninth planet until 2006.",
+      "facts": [
+        "Has a heart-shaped nitrogen ice glacier named Tombaugh Regio",
+        "Charon, its largest moon, is so big Pluto and Charon orbit a shared center of mass",
+        "Visited by NASA's New Horizons spacecraft in July 2015"
+      ]
+    }
+  ],
+  "constellations": [
+    {
+      "id": "orion",
+      "name": "Orion",
+      "englishName": "The Hunter",
+      "centerRA": 5.5,
+      "centerDec": 5.0,
+      "description": "Orion is one of the most prominent and recognizable constellations in the night sky. It contains bright stars such as Betelgeuse and Rigel, as well as the famous Orion Nebula.",
+      "stars": [
+        { "id": "betelgeuse", "name": "Betelgeuse", "ra": 5.92, "dec": 7.41, "mag": 0.5, "color": "#FF4500" },
+        { "id": "rigel", "name": "Rigel", "ra": 5.24, "dec": -8.2, "mag": 0.12, "color": "#E6F0FF" },
+        { "id": "bellatrix", "name": "Bellatrix", "ra": 5.42, "dec": 6.35, "mag": 1.64, "color": "#D0E0FF" },
+        { "id": "saiph", "name": "Saiph", "ra": 5.79, "dec": -9.67, "mag": 2.07, "color": "#B0D0FF" },
+        { "id": "alnitak", "name": "Alnitak", "ra": 5.68, "dec": -1.94, "mag": 1.77, "color": "#D0E0FF" },
+        { "id": "alnilam", "name": "Alnilam", "ra": 5.60, "dec": -1.20, "mag": 1.69, "color": "#D0E0FF" },
+        { "id": "mintaka", "name": "Mintaka", "ra": 5.53, "dec": -0.30, "mag": 2.23, "color": "#D0E0FF" }
+      ],
+      "lines": [
+        ["betelgeuse", "bellatrix"],
+        ["bellatrix", "mintaka"],
+        ["mintaka", "alnilam"],
+        ["alnilam", "alnitak"],
+        ["alnitak", "saiph"],
+        ["betelgeuse", "alnitak"],
+        ["mintaka", "rigel"]
+      ]
+    },
+    {
+      "id": "ursa_major",
+      "name": "Ursa Major",
+      "englishName": "Great Bear / Big Dipper",
+      "centerRA": 11.5,
+      "centerDec": 55.0,
+      "description": "Ursa Major is a constellation in the northern sky. Its seven brightest stars form the famous 'Big Dipper' asterism, used for finding Polaris, the North Star.",
+      "stars": [
+        { "id": "dubhe", "name": "Dubhe", "ra": 11.06, "dec": 61.75, "mag": 1.79, "color": "#FFD700" },
+        { "id": "merak", "name": "Merak", "ra": 11.03, "dec": 56.38, "mag": 2.37, "color": "#FFFFFF" },
+        { "id": "phecda", "name": "Phecda", "ra": 11.90, "dec": 53.69, "mag": 2.44, "color": "#E6F0FF" },
+        { "id": "megrez", "name": "Megrez", "ra": 12.26, "dec": 57.03, "mag": 3.31, "color": "#E6F0FF" },
+        { "id": "alioth", "name": "Alioth", "ra": 12.90, "dec": 55.96, "mag": 1.77, "color": "#E6F0FF" },
+        { "id": "mizar", "name": "Mizar", "ra": 13.40, "dec": 54.92, "mag": 2.23, "color": "#E6F0FF" },
+        { "id": "alkaid", "name": "Alkaid", "ra": 13.79, "dec": 49.31, "mag": 1.86, "color": "#B0D0FF" }
+      ],
+      "lines": [
+        ["dubhe", "merak"],
+        ["merak", "phecda"],
+        ["phecda", "megrez"],
+        ["megrez", "dubhe"],
+        ["megrez", "alioth"],
+        ["alioth", "mizar"],
+        ["mizar", "alkaid"]
+      ]
+    },
+    {
+      "id": "cassiopeia",
+      "name": "Cassiopeia",
+      "englishName": "The Queen",
+      "centerRA": 1.0,
+      "centerDec": 60.0,
+      "description": "Cassiopeia is a distinctive constellation in the northern sky, easily recognizable by its five bright stars forming an 'M' or 'W' shape.",
+      "stars": [
+        { "id": "caph", "name": "Caph", "ra": 0.15, "dec": 59.15, "mag": 2.28, "color": "#FFFFE0" },
+        { "id": "schedar", "name": "Schedar", "ra": 0.68, "dec": 56.54, "mag": 2.24, "color": "#FFD700" },
+        { "id": "gamma_cas", "name": "Gamma Cas", "ra": 0.94, "dec": 60.72, "mag": 2.15, "color": "#B0D0FF" },
+        { "id": "rukbah", "name": "Rukbah", "ra": 1.43, "dec": 60.23, "mag": 2.68, "color": "#FFFFFF" },
+        { "id": "segin", "name": "Segin", "ra": 1.90, "dec": 63.67, "mag": 3.35, "color": "#B0D0FF" }
+      ],
+      "lines": [
+        ["caph", "schedar"],
+        ["schedar", "gamma_cas"],
+        ["gamma_cas", "rukbah"],
+        ["rukbah", "segin"]
+      ]
+    },
+    {
+      "id": "cygnus",
+      "name": "Cygnus",
+      "englishName": "The Swan / Northern Cross",
+      "centerRA": 20.5,
+      "centerDec": 42.0,
+      "description": "Cygnus is a northern constellation lying on the plane of the Milky Way. Its main pattern forms the 'Northern Cross'. Deneb is its brightest star.",
+      "stars": [
+        { "id": "deneb", "name": "Deneb", "ra": 20.69, "dec": 45.28, "mag": 1.25, "color": "#E6F0FF" },
+        { "id": "sadr", "name": "Sadr", "ra": 20.37, "dec": 40.26, "mag": 2.23, "color": "#FFF8DC" },
+        { "id": "albireo", "name": "Albireo", "ra": 19.51, "dec": 27.96, "mag": 3.05, "color": "#FFD700" },
+        { "id": "gienah", "name": "Gienah", "ra": 20.77, "dec": 33.97, "mag": 2.48, "color": "#FFF8DC" },
+        { "id": "delta_cyg", "name": "Delta Cygni", "ra": 19.75, "dec": 45.13, "mag": 2.87, "color": "#B0D0FF" }
+      ],
+      "lines": [
+        ["deneb", "sadr"],
+        ["sadr", "albireo"],
+        ["gienah", "sadr"],
+        ["sadr", "delta_cyg"]
+      ]
+    },
+    {
+      "id": "scorpius",
+      "name": "Scorpius",
+      "englishName": "The Scorpion",
+      "centerRA": 16.8,
+      "centerDec": -30.0,
+      "description": "Scorpius is one of the constellations of the zodiac, located in the southern sky near the center of the Milky Way. Its heart is marked by the red supergiant Antares.",
+      "stars": [
+        { "id": "antares", "name": "Antares", "ra": 16.49, "dec": -26.43, "mag": 1.06, "color": "#FF4500" },
+        { "id": "graffias", "name": "Graffias", "ra": 16.09, "dec": -19.80, "mag": 2.56, "color": "#B0D0FF" },
+        { "id": "dschubba", "name": "Dschubba", "ra": 16.00, "dec": -22.62, "mag": 2.29, "color": "#B0D0FF" },
+        { "id": "sargas", "name": "Sargas", "ra": 17.62, "dec": -42.99, "mag": 1.86, "color": "#FFF8DC" },
+        { "id": "shaula", "name": "Shaula", "ra": 17.56, "dec": -37.06, "mag": 1.62, "color": "#B0D0FF" }
+      ],
+      "lines": [
+        ["graffias", "dschubba"],
+        ["dschubba", "antares"],
+        ["antares", "sargas"],
+        ["sargas", "shaula"]
+      ]
+    }
+  ]
+}
